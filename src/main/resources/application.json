@@ -1,18 +1,11 @@
 {
-  "whatsapp-bot": {
-    "mode": "ai",
-    "groq": {
-      "endpoint": "https://api.groq.com/openai",
-      "model": "llama3-8b-8192",
-      "apiKey": "YOUR_GROQ_API_KEY"
-    },
-    "twilio": {
-      "accountSid": "YOUR_TWILIO_ACCOUNT_SID",
-      "authToken": "YOUR_TWILIO_AUTH_TOKEN",
-      "whatsappNumber": "whatsapp:+14155238886"
-    }
-  }
+  "whatsapp-bot.mode": "static",
+
+  "whatsapp-bot.groq.endpoint": "https://api.groq.com/openai/v1/chat/completions",
+  "whatsapp-bot.groq.model": "llama-3.3-70b-versatile",
+  "whatsapp-bot.groq.apiKey": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+
+  "whatsapp-bot.twilio.accountSid": "xxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+  "whatsapp-bot.twilio.authToken": "xxxxxxxxxxxxxxxxxxxxxxxx",
+  "whatsapp-bot.twilio.whatsappNumber": "whatsapp:+14155238886"
 }
-
-
-
