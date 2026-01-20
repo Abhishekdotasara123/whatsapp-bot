@@ -1,0 +1,18 @@
+{
+  "whatsapp-bot": {
+    "mode": "ai",
+    "groq": {
+      "endpoint": "https://api.groq.com/openai",
+      "model": "llama3-8b-8192",
+      "apiKey": "YOUR_GROQ_API_KEY"
+    },
+    "twilio": {
+      "accountSid": "YOUR_TWILIO_ACCOUNT_SID",
+      "authToken": "YOUR_TWILIO_AUTH_TOKEN",
+      "whatsappNumber": "whatsapp:+14155238886"
+    }
+  }
+}
+
+
+
